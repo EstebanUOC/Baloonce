@@ -1,6 +1,6 @@
 # Baloonce 🎈
 
-**Winner of the Best AI Video Game Award – Game Jam of the 7th International Summer School on Artificial Intelligence and Games (Malmö University, Sweden, June 2025).**
+**1st place – Best AI Video Game Award – Game Jam of the 7th International Summer School on Artificial Intelligence and Games (Malmö University, Sweden, June 2025).**
 
 Baloonce is a physical, camera-based party game built in two days around the jam theme ***lagom***, the Swedish idea of *"not too little, not too much, just the right amount"*. Two players play with real balloons in front of a webcam. The game shows a target arrangement of coloured balloons, the players memorise it, and then they race against the clock to hold their balloons in exactly the right colours and positions. A real-time computer vision pipeline checks the arrangement and moves them to the next level.
 
