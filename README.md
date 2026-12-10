@@ -4,11 +4,14 @@
 
 Baloonce is a physical, camera-based party game built in two days around the jam theme ***lagom***, the Swedish idea of *"not too little, not too much, just the right amount"*. Two players play with real balloons in front of a webcam. The game shows a target arrangement of coloured balloons, the players memorise it, and then they race against the clock to hold their balloons in exactly the right colours and positions. A real-time computer vision pipeline checks the arrangement and moves them to the next level.
 
-![The Baloonce team playing at the Summer School](docs/baloonce_event.jpg)
+<p align="center">
+  <img src="docs/title_screen.jpg" width="48%" alt="Baloonce title screen at the Summer School"/>
+  <img src="docs/award_first_place.jpg" width="48%" alt="Baloonce announced as the winner at the award ceremony"/>
+</p>
 
-| Memorise the arrangement | Reproduce it with real balloons |
+| Memorise the arrangement | The balloons |
 |---|---|
-| ![Level 3 target](assets/GUI/Order/2.jpg) | ![Gameplay](docs/baloonce_gameplay.jpg) |
+| ![Level 3 target](assets/GUI/Order/2.jpg) | ![Balloons ready to play](docs/balloons.jpg) |
 
 ## How it works
 
@@ -37,6 +40,13 @@ python Baloonce.py
 ```
 
 Tips: play in a well-lit room against a plain background, and keep the balloons about 1–2 m from the camera. HSV colour ranges can be adjusted in `system/camera_scanner.py`.
+
+## At the Summer School
+
+<p align="center">
+  <img src="docs/demo_summer_school.jpg" width="40%" alt="Demo session at Malmö University"/>
+  <img src="docs/award_trophy.jpg" width="40%" alt="Award trophy and the Artificial Intelligence and Games book"/>
+</p>
 
 ## Team
 
